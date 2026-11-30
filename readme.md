@@ -85,7 +85,7 @@
 * [Cytoscape](https://cytoscape.org/) - Open source graph visualization platform software runs on Windows, Mac and Linux.
 * [Cytoscape.js](https://js.cytoscape.org/) - Graph visualization tookit for JavaScript.
 * [Sigma.js](https://www.sigmajs.org/) - JavaScript library aimed at visualizing larger graphs. 
-* [Kineviz](https://www.kineviz.com/) - Browser-based visual analytics platform for exploring, analyzing and presenting knowledge graphs and other connected data in 2D and 3D, from Kineviz.
+* [Kineviz](https://www.kineviz.com/) - Browser-based graph visualization and link analysis platform with an AI agent whose findings link back to the source data. Connects to external and internal data sources.
 
 ### Graph Construction
 

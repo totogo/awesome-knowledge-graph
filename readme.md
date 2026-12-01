@@ -146,6 +146,7 @@
 ### Semantic Network
 
 * [ConceptNet](http://conceptnet.io/) - ConceptNet is a freely-available semantic network, designed to help computers understand the meanings of words that people use.
+* [Linguabase](https://www.linguabase.org/) - A CC0 semantic database of English, with related words by sense, antonyms and word families.
 * [Microsoft Concept Graph](https://concept.research.microsoft.com/) - For Short Text Understanding
 * [OpenHowNet](https://openhownet.thunlp.org) - An Open Sememe-based Lexical Knowledge Base in Chinese.
 * [WordNet](http://wordnet.princeton.edu/) - A free large lexical database of English from Princeton University.

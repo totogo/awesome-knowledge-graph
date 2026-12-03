@@ -142,6 +142,7 @@
 * [Zhishi.me](http://zhishi.me/) - Knowledge Graph data extracted from the largest Chinese encyclopedias,  [Baidu Baike](https://baike.baidu.com/), [Hudong Baike](https://www.baike.com/) and [Chinese Wikipedia](https://zh.wikipedia.org/).
 * [NELL](http://rtw.ml.cmu.edu/rtw/) - Never-Ending Language Learner, read the web and extract facts from text found in web pages continuously and improve itself.
 * [Golden Protocol](https://golden.xyz/) - A decentralized canonical knowledge graph. It is open, transparent, consensus, bounty enabled and built in the age of Web 3.
+* [Wikidata Entity Knowledge Graph MCP](https://github.com/theluckystrike/wikidata-entity-knowledge-graph-mcp) - Open-source remote MCP server for searching Wikidata entities, reading structured claims and properties, and running SPARQL queries without an API key.
 
 ### Semantic Network
 

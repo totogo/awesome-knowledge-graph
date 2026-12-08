@@ -142,6 +142,7 @@
 * [Zhishi.me](http://zhishi.me/) - Knowledge Graph data extracted from the largest Chinese encyclopedias,  [Baidu Baike](https://baike.baidu.com/), [Hudong Baike](https://www.baike.com/) and [Chinese Wikipedia](https://zh.wikipedia.org/).
 * [NELL](http://rtw.ml.cmu.edu/rtw/) - Never-Ending Language Learner, read the web and extract facts from text found in web pages continuously and improve itself.
 * [Golden Protocol](https://golden.xyz/) - A decentralized canonical knowledge graph. It is open, transparent, consensus, bounty enabled and built in the age of Web 3.
+* [OpenAristotle](https://github.com/SergiuDeveloper/OpenAristotle) - An open, fully symbolic knowledge base built from Wikipedia by language models and reasoned over by SWI-Prolog. Every statement is a fact with an id that points to its source article revision, and rules for classes, parts, places and warnings let it answer multi-hop questions no single article covers. Queryable in the browser, by API and over MCP.
 
 ### Semantic Network
 

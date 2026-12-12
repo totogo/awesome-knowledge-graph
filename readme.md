@@ -156,6 +156,7 @@
 * [Microsoft Academic](https://academic.microsoft.com/) - Microsoft Academic (MA) employs advances in machine learning, semantic inference and knowledge discovery to help you explore scholarly information in more powerful ways than ever before.
 * [AceMap](https://www.acemap.info/) - Academic search engine based on knowledge graph which includes entities like paper, author, institution and etc. 
 * [Semantic Scholar](https://www.semanticscholar.org/) - A free, AI-powered research tool for scientific literature. Collaborating with academic publishers to build a trustworthy and authoritative scientific knowledge graph.
+* [SpecStream Data Catalog](https://specstream.ai/data) : 25.9M+ structured CSV datasets across 182+ families and 56 native languages covering global companies, RIA wealth advisers, federal contractors, clinical trials, and FDA MedTech.
 
 ### Other Domain
 

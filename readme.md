@@ -164,6 +164,7 @@
 * [Unified Medical Language System (UMLS)](https://www.nlm.nih.gov/research/umls/index.html) - The UMLS integrates and distributes key terminology, classification and coding standards, and associated resources to promote creation of more effective and interoperable biomedical information systems and services, including electronic health records.
 * [DrugBank](https://go.drugbank.com/) - Knowledge base for drug interactions, pharmacology, chemical structures, targets, metabolism, and more. 
 * [STRING](https://string-db.org/) - A database of known and predicted protein-protein interactions.
+* [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Open 15-language medical & nutrition knowledge directory (28 clinical specialties, 961 A-Z topics; CC BY 4.0, Zenodo DOI 10.5281/zenodo.25181432) with a 2-level medical knowledge graph API, OpenAPI 3.1, 5 Agent Skills, and a zero-auth Remote MCP server.
 
 ## Learning Materials
 

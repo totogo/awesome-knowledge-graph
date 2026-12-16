@@ -161,6 +161,7 @@
 
 * [Lynx](https://lynx-project.eu/) - an ecosystem of smart cloud services to better manage compliance, based on a Legal Knowledge Graph (LKG) which integrates and links heterogeneous compliance data sources including legislation, case law, standards and other private contracts.
 * [ResearchSpace](https://researchspace.org/) - A culture heritage knowledge graph from the British Museum. 
+* [Chronological Norse & Greek Mythology Entity Graph](https://github.com/ltvspot/norse-greek-mythology-entity-graph) - A source-cited knowledge graph of Greek and Norse mythology linking deities, heroes, monsters and realms through typed relationships, with a relative chronology, as CSV and JSON (CC BY 4.0; [DOI](https://doi.org/10.5281/zenodo.25115533)).
 * [Unified Medical Language System (UMLS)](https://www.nlm.nih.gov/research/umls/index.html) - The UMLS integrates and distributes key terminology, classification and coding standards, and associated resources to promote creation of more effective and interoperable biomedical information systems and services, including electronic health records.
 * [DrugBank](https://go.drugbank.com/) - Knowledge base for drug interactions, pharmacology, chemical structures, targets, metabolism, and more. 
 * [STRING](https://string-db.org/) - A database of known and predicted protein-protein interactions.

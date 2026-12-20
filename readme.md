@@ -126,6 +126,7 @@
 
 * [Dedupe](https://github.com/dedupeio/dedupe) - dedupe is a python library that uses machine learning to perform fuzzy matching, deduplication and entity resolution quickly on structured data.
 * [LIMES](https://github.com/dice-group/LIMES) - Link Discovery Framework for Metric Spaces.
+* [Relational Identity Structure (RIS)](https://github.com/antofallea/relational-identity-structure) - Python graph-based entity resolution research prototype using deterministic weighted relational hash signatures and reproducible matching/streaming merge benchmarks.
 
 ## Knowledge Graph Dataset
 

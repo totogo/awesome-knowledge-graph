@@ -85,6 +85,7 @@
 * [Cytoscape](https://cytoscape.org/) - Open source graph visualization platform software runs on Windows, Mac and Linux.
 * [Cytoscape.js](https://js.cytoscape.org/) - Graph visualization tookit for JavaScript.
 * [Sigma.js](https://www.sigmajs.org/) - JavaScript library aimed at visualizing larger graphs. 
+* [See the Forest Atlas](https://community.obsidian.md/plugins/seetheforest-atlas) - Interactive constellation graph visualization, Personal Knowledge Card exporter, and playable star-map plugin for local Markdown vaults in desktop Obsidian.
 
 ### Graph Construction
 

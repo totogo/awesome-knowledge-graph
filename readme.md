@@ -63,6 +63,7 @@
 * [Virtuoso](https://virtuoso.openlinksw.com/) - a "Data Junction Box" that drives enterprise and individual agility by deriving a Semantic Web of Linked Data from existing data silos
 * [Oxigraph](https://github.com/oxigraph/oxigraph) - a light wight triple store written in Rust.
 * [CLever](https://github.com/ad-freiburg/qlever) - a SPARQL engine that can efficiently index and query very large knowledge graphs with over 100 billion triples on a single standard PC or server
+* [Rena](https://github.com/xdwt-ai/rena) - single-binary Rust AI-Native ontology database & W3C RDF/SPARQL/SHACL/OWL triple store (W3C 1.1 Stable; 1.2 & Living Ontology Experimental) with tiered fmt v8 storage, SIMD morsel execution, Streamable HTTP MCP gateway, and Wasm SDK (Apache-2.0).
 
 ### Graph Computing Frameworks
 
